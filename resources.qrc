@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/backIMG.PNG</file>
+    </qresource>
+</RCC>

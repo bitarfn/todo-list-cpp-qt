@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PrivateMainWindow</class>
+ <widget class="QWidget" name="PrivateMainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>598</width>
+    <height>630</height>
+   </rect>
+  </property>
+  <property name="cursor">
+   <cursorShape>ArrowCursor</cursorShape>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#PrivateMainWindow{
+background-color: rgb(0, 0, 0);
+}</string>
+  </property>
+  <widget class="QPushButton" name="manageaccountButton">
+   <property name="geometry">
+    <rect>
+     <x>430</x>
+     <y>570</y>
+     <width>121</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="acceptDrops">
+    <bool>true</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#manageaccountButton{
+border-radius: 8px;
+	background-color: rgb(0,0,0);
+	color: rgb(153, 168, 187);
+}</string>
+   </property>
+   <property name="text">
+    <string>manage account</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>20</y>
+     <width>31</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#label{
+background-color: rgb(237, 162, 138);
+	color: rgb(153, 168, 187);
+	font: 10pt &quot;MS Shell Dlg 2&quot;;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>90</x>
+     <y>30</y>
+     <width>311</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#label_2{
+	color: rgb(255, 255, 255);
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="newListButton">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>570</y>
+     <width>111</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#newListButton{
+border-radius: 8px;
+	background-color: rgb(0,0,0);
+	color: rgb(153, 168, 187);
+	font: 10pt &quot;MS Shell Dlg 2&quot;;
+}</string>
+   </property>
+   <property name="text">
+    <string>+   New List</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="AllButton">
+   <property name="geometry">
+    <rect>
+     <x>90</x>
+     <y>100</y>
+     <width>51</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#AllButton{
+border-radius: 8px;
+	background-color: rgb(0, 0, 0);
+	color: rgb(255, 255, 255);
+	font: 75 12pt &quot;MS Shell Dlg 2&quot;;
+	}</string>
+   </property>
+   <property name="text">
+    <string>All</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="ImportantButton">
+   <property name="geometry">
+    <rect>
+     <x>90</x>
+     <y>160</y>
+     <width>111</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#ImportantButton{
+border-radius: 8px;
+	background-color: rgb(0, 0, 0);
+	color: rgb(255, 255, 255);
+	font: 75 12pt &quot;MS Shell Dlg 2&quot;;
+	}</string>
+   </property>
+   <property name="text">
+    <string>Important</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="AssignedButton">
+   <property name="geometry">
+    <rect>
+     <x>90</x>
+     <y>220</y>
+     <width>161</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#AssignedButton{
+border-radius: 8px;
+	background-color: rgb(0, 0, 0);
+	color: rgb(255, 255, 255);
+	font: 75 12pt &quot;MS Shell Dlg 2&quot;;
+	}</string>
+   </property>
+   <property name="text">
+    <string>Assigned to me</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="listsButton">
+   <property name="geometry">
+    <rect>
+     <x>90</x>
+     <y>280</y>
+     <width>93</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#listsButton{
+border-radius: 8px;
+	background-color: rgb(0, 0, 0);
+	color: rgb(255, 255, 255);
+	font: 75 12pt &quot;MS Shell Dlg 2&quot;;
+	}</string>
+   </property>
+   <property name="text">
+    <string>Lists    </string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,36 @@
+# Qt / Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.qmlproject.user
+*.creator.user
+*.creator.user.*
+
+# Build directories
+build/
+build-*/
+out/
+debug/
+release/
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+
+# Generated Qt files
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
